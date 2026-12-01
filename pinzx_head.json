@@ -1,5 +1,5 @@
 {
-  "remarks": "PinzX - WebMode - [AimHead]",
+  "remarks": "PinzXiter LOCKED-HWD",
   "inbounds": [
     {
       "listen": "127.0.0.1",
@@ -10,7 +10,11 @@
         "udp": true
       },
       "sniffing": {
-        "destOverride": ["http", "tls", "quic"],
+        "destOverride": [
+          "http",
+          "tls",
+          "quic"
+        ],
         "enabled": true,
         "routeOnly": false
       },
@@ -21,7 +25,11 @@
       "port": 10809,
       "protocol": "http",
       "sniffing": {
-        "destOverride": ["http", "tls", "quic"],
+        "destOverride": [
+          "http",
+          "tls",
+          "quic"
+        ],
         "enabled": true,
         "routeOnly": false
       },
@@ -32,20 +40,22 @@
     {
       "protocol": "hysteria",
       "settings": {
-        "address": "proxy-eu.dripwire.cc",
+        "address": "proxy-br.dripwire.cc",
         "port": 443,
         "version": 2
       },
       "streamSettings": {
         "hysteriaSettings": {
-          "auth": "9843272041:297d15bfb5be9d71",
+          "auth": "2771696955:57f02232fc745e7e",
           "version": 2
         },
         "network": "hysteria",
         "security": "tls",
         "tlsSettings": {
-          "alpn": ["h3"],
-          "serverName": "proxy-eu.dripwire.cc",
+          "alpn": [
+            "h3"
+          ],
+          "serverName": "proxy-br.dripwire.cc",
           "show": false
         },
         "finalmask": {
